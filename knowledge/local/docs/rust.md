@@ -1,0 +1,142 @@
+# Rust
+
+Source ID: rust
+Knowledge Type: roadmap-detail
+Label Count: 135
+
+Labels:
+- Rust
+- Introduction
+- What is Rust?
+- Continue learning with following roadmaps
+- Backend
+- DevOps
+- Why use Rust?
+- Environment Setup
+- Installing Rust and Cargo
+- IDEs and Rust Toolchains
+- Rust REPL (Rust Playground)
+- Language Basics
+- Syntax and Semantics
+- Variables, DataTypes and Constants
+- Control Flow and Constructs
+- Functions and Method Syntax
+- Pattern Matching & Destructuring
+- Constructs
+- Enums
+- Structs
+- Traits
+- Impl Blocks
+- Data Structures
+- Integers
+- Boolean
+- Floats
+- Character
+- Tuple
+- String
+- Array
+- Hashmap
+- Vector
+- Hashset
+- LinkedList
+- Stack
+- Queue
+- Binary Heap
+- Ownsership System
+- Ownsership Rules & Memory Safety
+- Borrowing, References and Slices
+- Deep Dive: Stack vs Heap
+- Advanced Topics
+- BTreeMap
+- BTreeSet
+- RC
+- Arc
+- Mutex
+- RwLock
+- Channels
+- Error Handling
+- Option and Result Enumerations
+- Propagating Errors and `?` Operator
+- Custom Error Types and Traits
+- Modules & Crates
+- Code Organization & Namespacing
+- Dependency Management with Cargo
+- Publishing on Crates.io
+- Concurrency & Parallelism
+- Threads, Channels and Message Passing
+- Atomic Operations & Memory Barriers
+- Futures and Async/Await Paradigm
+- Testing
+- Unit & Integration Testing
+- Mocking & Property Based Testing
+- Traits & Generics
+- Trait Definitions & Implementations
+- Trait Bounds and Associated Types
+- Generics & Type-Level Programming
+- Lifetimes & Borrow Checker
+- Explicit Lifetime Annotations
+- Lifetime Elision Rules
+- Covariant & Contravariant Lifetimes
+- Macros & Metaprogramming
+- Declarative Macros with macro_rules!
+- Procedural Macros & Custom Derive
+- Domain Specific Languages (DSLs)
+- Web Development
+- Ecosystem and Libraries
+- Axum
+- Actix
+- Leptos
+- Loco
+- Rocket
+- Asynchronous Programming
+- Tokio
+- async-std
+- smol
+- Personal recommendation: Axum
+- Networking
+- reqwest
+- hyper
+- quinn
+- Serialization / Deserialization
+- Serde
+- json-rust
+- toml-rust
+- Database and ORM
+- Diesel
+- sqlx
+- rusqlite
+- Cryptography
+- rust-crypto
+- sodiumoxide
+- ring
+- CLI Utilities
+- clap
+- structopt
+- termion
+- Game Development
+- bevy
+- fyrox
+- ggez
+- macroquad
+- wgpu-rs
+- GUI Development
+- tauri
+- gtk-rs
+- relm
+- Embedded and Systems
+- embedded-hal
+- rppal
+- nrf-hal
+- WebAssembly (WASM)
+- wasm-bindgen
+- wasm-pack
+- wasmer
+- Debugging
+- rust-gdb
+- rust-lldb
+- Documenting with `rustdoc`
+- Performance and Profiling
+- Criterion.rs
+- Related Roadmaps
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

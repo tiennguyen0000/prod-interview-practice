@@ -1,0 +1,82 @@
+# Kubernetes
+
+Source ID: kubernetes
+Knowledge Type: roadmap-detail
+Label Count: 75
+
+Labels:
+- Kubernetes
+- Introduction
+- Overview of Kubernetes
+- Why use Kubernetes?
+- Key Concepts and Terminologies
+- Kubernetes Alternatives
+- Containers
+- Setting up Kubernetes
+- Deploying your First Application
+- Choosing a Managed Provider
+- Installing a Local Cluster
+- Running Applications
+- Pods
+- ReplicaSets
+- Deployments
+- StatefulSets
+- Jobs
+- Services and Networking
+- External Access to Services
+- Load Balancing
+- Networking & Pod-to-Pod Communication
+- Configuration Management
+- Injecting Pod Config with ConfigMaps
+- Using Secrets for Sensitive Data
+- Resource Management
+- Setting Resource Requests and Limits
+- Assigning Quotas to Namespaces
+- Monitoring & Optimizing Resource Usage
+- Security
+- Role Based Access Control (RBAC)
+- Network Security
+- Container and Pod Security
+- Monitoring and Logging
+- Logs
+- Metrics
+- Traces
+- Resource Health
+- Observability Engines
+- Autoscaling
+- Horizontal Pod Autoscaler (HPA)
+- Vertical Pod Autoscaler (VPA)
+- Cluster Autoscaling
+- Scheduling
+- Basics
+- Taints and Tolerations
+- Topology Spread Constraints
+- Pod Priorities
+- Evictions
+- Storage and Volumes
+- CSI Drivers
+- Stateful Applications
+- Deployment Patterns
+- CI / CD Integration
+- GitOps
+- Helm Charts
+- Canary Deployments
+- Rolling Updates / Rollbacks
+- Advanced Topics
+- Creating Custom Controllers
+- Custom Schedulers and Extenders
+- Custom Resource Definitions (CRDs)
+- Kubernetes Extensions and APIs
+- Should you manage your own Cluster?
+- Installing the Control Plane
+- Adding and Managing Worker Nodes
+- Multi-Cluster Management
+- Cluster Operations
+- Continue learning with following roadmaps
+- DevOps
+- Backend
+- Docker
+- Related Roadmaps
+- Blue-Green Deployments
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

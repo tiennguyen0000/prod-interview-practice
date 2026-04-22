@@ -1,0 +1,176 @@
+# Angular
+
+Source ID: angular
+Knowledge Type: roadmap-detail
+Label Count: 169
+
+Labels:
+- Angular
+- Have a look at the following related roadmaps
+- TypeScript
+- Frontend
+- React
+- Node.js
+- JavaScript Roadmap
+- Introduction to Angular
+- Angular Architecture
+- Setting up a New Project
+- Angular and History
+- Learn TypeScript Basics
+- Components
+- Component Anatomy
+- Provider
+- changeDetection
+- Template
+- Standalone
+- viewProvider
+- Encapsulation
+- Selector
+- Styles
+- Imports
+- Metadata
+- Communication
+- Parent-Child Interaction
+- ViewChild
+- ContentChild
+- Component Lifecycle
+- Dynamic Components
+- Modules
+- Module Architecture
+- Creating Components
+- Creating Modules
+- Feature Modules
+- Lazy Loading Modules
+- Dependencies
+- Templates
+- Interpolation
+- Template Statements
+- Understand Binding
+- Data Binding
+- Property Binding
+- Attribute Binding
+- Event Binding
+- Two-way Binding
+- Control Flow
+- @Input & @Output
+- Template Ref Vars
+- Template Syntax
+- @if
+- @else
+- @else if
+- @for
+- @switch
+- @case
+- @default
+- @let
+- @defer
+- Pipes
+- Change Detection
+- Common Pipes
+- Pipes Precedence
+- Custom Pipes
+- Directives
+- Structural Directives
+- Attribute Directives
+- Custom Directives
+- Routing
+- Configuration
+- Lazy Loading
+- Router Outlets
+- Router Links
+- Router Events
+- Guards
+- Services & Remote Data
+- Dependency Injection
+- Forms
+- Reactive Forms
+- Typed Forms
+- Template-driven Forms
+- Dynamic Forms
+- Custom Validators
+- Control Value Accessor
+- HTTP Client
+- Setting Up the Client
+- Making Requests
+- Writing Interceptors
+- RxJS Basics
+- Observable Pattern
+- Observable Lifecycle
+- RxJS vs Promises
+- Operators
+- Filtering
+- Rate Limiting
+- Transformation
+- Combination
+- Signals
+- RxJS Interop
+- Inputs as Signals
+- Queries as Signals
+- Model Inputs
+- State Management
+- NGXS
+- NgRx
+- Elf
+- Zones
+- Zoneless Applications
+- Developer Tools
+- Angular CLI
+- Local Setup
+- Deployment
+- End-to-End Testing
+- Schematics
+- Build Environments
+- CLI Builders
+- AoT Compilation
+- DevTools
+- Language Service
+- Libraries
+- Using Libraries
+- Creating Libraries
+- SSR
+- SSG
+- AnalogJS
+- Security
+- Cross-site Scripting
+- Sanitization
+- Trusting Safe Values
+- Enforce Trusted Types
+- HTTP Vulnerabilities
+- Cross-site Request Forgery
+- HttpClient CSRF
+- XSRF protection
+- Cross-site Script Inclusion
+- Accessibility
+- Attributes
+- UI Components
+- Containers
+- Link Identification
+- Performance
+- Deferrable Views
+- Image Optimization
+- Zone Pollution
+- Slow Computations
+- Hydration
+- Testing
+- Testing Services
+- Testing Pipes
+- Testing Requests
+- Services with Dependencies
+- Component Bindings
+- Testing Directives
+- Debugging Tests
+- Component Templates
+- Code Coverage
+- Internationalization
+- Localize Package
+- Locales by ID
+- Translation Files
+- Multiple Locales
+- Animation
+- Transitions & Triggers
+- Complex Sequences
+- Reusable Animations
+- Route Transitions
+- Vue.js
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

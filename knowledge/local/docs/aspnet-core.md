@@ -1,0 +1,173 @@
+# Aspnet Core
+
+Source ID: aspnet-core
+Knowledge Type: roadmap-detail
+Label Count: 166
+
+Labels:
+- ASP.NET Core
+- Visit Backend path and see what you missed
+- Backend Roadmap
+- General Development Skills
+- C#
+- .NET
+- .NET CLI
+- Learn the Basics of C#
+- Git - Version Control
+- GitHub, GitLab, BitBucket
+- HTTP / HTTPs Protocol
+- Data Structures and Algorithms
+- Database Fundamentals
+- SQL Basics
+- Database Design Basics
+- Stored Procedures
+- Constraints
+- Triggers
+- ASP.NET Core Basics
+- MVC
+- REST
+- Razor Pages
+- Razor Components
+- Middlewares
+- Filters and Attributes
+- App Settings and Configs
+- StyleCop Rules
+- Minimal APIs
+- Object Relational Mapping
+- Entity Framework Core
+- Framework Basics
+- Code First + Migrations
+- Lazy, Eager, Explicit Loading
+- Change Tracker API
+- Dapper
+- RepoDB
+- NHibernate
+- Dependency Injection
+- Scrutor
+- Life Cycles
+- DI Containers
+- Microsoft.Extensions
+- AutoFac
+- Scoped
+- Transient
+- Singleton
+- Caching
+- Memory Cache
+- Entity Framework 2nd Level Cache
+- Distributed Cache
+- Memcached
+- Redis
+- Databases
+- Search Engines
+- Elastic Search
+- Solr
+- Sphinx
+- Cloud
+- Cosmos DB
+- Dynamo DB
+- Relational
+- SQL Server
+- PostgreSQL
+- MariaDB
+- MySQL
+- NoSQL
+- MongoDB
+- Cassandra
+- LiteDB
+- CouchDB
+- Log Frameworks
+- Serilog
+- NLog
+- API Clients and Communication
+- Gridlify
+- Odata
+- GraphQL
+- GraphQL .NET
+- HotChocolate
+- gRPC
+- Real-Time Communication
+- Web Sockets
+- SignalR Core
+- Object Mapping
+- AutoMapper
+- Mapperly
+- Manual Mapping
+- Task Scheduling
+- Native Background Service
+- Hangfire
+- Quartz
+- Coravel
+- Testing
+- Playwright
+- Puppeteer
+- Cypress
+- WebApplicationFactory
+- Test Containers
+- .NET Aspire
+- Respawn
+- Specflow
+- Light BDD
+- Unit Testing Frameworks
+- XUnit
+- NUnit
+- Assertions
+- Shouldly
+- Mocking
+- NSubstitute
+- Moq
+- FakeItEasy
+- AutoFixture
+- Bogus
+- Microservices
+- E2E Testing
+- Integration Testing
+- Behavior Testing
+- Fake Data Generation
+- Message Brokers
+- ActiveMQ
+- Kafka
+- RabbitMQ
+- NetMQ
+- Azure Service Bus
+- Message Bus
+- Mass Transit
+- NServiceBus
+- EasyNetQ
+- API Gateway
+- Ocelot
+- YARP
+- Containerization
+- Docker
+- Kubernetes
+- Other
+- Orleans
+- SteelToe
+- Dapr
+- CI / CD
+- GitHub Actions
+- Azure Pipelines
+- GitLab CI/CD
+- Circle CI
+- Software Design and Architecture
+- Template Engines
+- Razor
+- Scriban
+- Fluid
+- Frameworks
+- Client-Side .NET
+- Blazor
+- .NET MAUI
+- Good-to-Know Libraries
+- Scalar
+- MediatR
+- FluentValidation
+- Polly
+- Marten
+- Nuke
+- Benchmark.NET
+- Distributed Lock
+- Moien Tajik
+- Special thanks for the roadmap contribution
+- MSTest
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

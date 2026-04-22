@@ -1,0 +1,14 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+chromadb==1.0.15
+pydantic==2.11.7
+PyYAML==6.0.2
+watchfiles==1.1.0
+psycopg2-binary==2.9.10
+sqlalchemy==2.0.43
+docx2txt==0.9
+python-multipart==0.0.20
+pymupdf==1.26.3
+langchain==0.3.27
+sentence-transformers==5.1.0
+prometheus-fastapi-instrumentator==7.1.0

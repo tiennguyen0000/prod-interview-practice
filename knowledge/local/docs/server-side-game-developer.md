@@ -1,0 +1,172 @@
+# Server Side Game Developer
+
+Source ID: server-side-game-developer
+Knowledge Type: roadmap-detail
+Label Count: 165
+
+Labels:
+- Game Developer
+- Visit the following relevant roadmaps
+- Client Side
+- Server-Side Development
+- Shout out to Chris Ohk who helped make the initial version of this roadmap.
+- Visit his GitHub
+- API Design
+- TCP
+- Checksum
+- Segment Structure
+- Connection
+- Resource Usage
+- Data Transfer
+- Max Segment Scaling
+- Window Scaling
+- Timestamp
+- Out-of-Band Data
+- Selective Ack.
+- Congestion Control
+- Reliable Transmission
+- Flow Control
+- Error Detection
+- Max Segment Size
+- Vulnerability
+- Denial of Service
+- Connection Hijacking
+- Veto
+- Operations
+- UDP
+- Reliability
+- Datagram
+- Packet Structure
+- TCP vs UDP
+- Reliable vs Unreliable
+- Ordered vs Unordered
+- Heavy vs Lightweight
+- Packet vs Datagram
+- Streaming vs Broadcast
+- IP
+- Capability
+- Link Capacity
+- Function
+- Datagram Construction
+- IP Addressing
+- Routing
+- Transactions
+- ARP
+- DNS
+- DHCP
+- Category
+- IPv4
+- IPv6
+- Security
+- TLS
+- Programming Languages
+- C/C++
+- C#
+- Java
+- Erlang
+- JavaScript
+- Go
+- Socket Programming
+- Byte Manipulation
+- Address Conversion
+- Descriptor
+- API
+- BSD Socket
+- Winsock
+- Serialization
+- JSON
+- XML
+- YAML
+- TOML
+- Protobuf
+- Multithreading
+- Synchronization
+- Barrier
+- Spinlock
+- Mutex
+- Semaphore
+- Future & Promises
+- Coroutine
+- Channel
+- Condition Variable
+- Thread Local Storage
+- Windows
+- pthread
+- Sharding
+- Fiber
+- Programming Techniques
+- Design Patterns
+- TDD
+- Dependency Injection
+- Dump Analysis
+- Functional Programming
+- Databases
+- RDBMS
+- MS SQL
+- MySQL
+- PostgreSQL
+- NoSQL
+- DynamoDB
+- MongoDB
+- Cassandra
+- Couchbase
+- Redis
+- Memcached
+- Key-Value
+- ORM
+- DAL
+- Cipher
+- SSL
+- RPC / REST
+- REST
+- gRPC
+- Message Queues
+- Apache Kafka
+- RabbitMQ
+- Actor Model
+- Akk.net (C#)
+- Akka (Java)
+- Asynchronous
+- Reactor
+- select
+- WSA Poll
+- epoll
+- kqueue
+- Proactor
+- IOCP
+- io_uring
+- Registered IO
+- Maximise your skills
+- Task-Based
+- goroutine (Go)
+- Concurrency (Java)
+- Asnc-await (C#)
+- Thread Building Block (C++)
+- Reactive Approach
+- OORP
+- FRP
+- Reactive Model
+- Synchrony
+- Determinism
+- Update Process
+- Cloud
+- Azure
+- GCP
+- AWS
+- Serverless
+- Data Clustering
+- Apache Spark
+- Containerization
+- Docker
+- Docker Compose
+- Kubernetes
+- AI
+- Cloud ML
+- Amazon ML
+- Azure ML
+- Deep Learning
+- TensorFlow
+- Pytorch
+- Client-side game Development
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

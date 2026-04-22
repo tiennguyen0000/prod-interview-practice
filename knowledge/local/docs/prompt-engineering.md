@@ -1,0 +1,83 @@
+# Prompt Engineering
+
+Source ID: prompt-engineering
+Knowledge Type: roadmap-detail
+Label Count: 76
+
+Labels:
+- Prompt Engineering
+- Related Roadmaps
+- Introduction
+- LLMs and how they work?
+- What is a Prompt?
+- What is Prompt Engineering?
+- Models offered by ____
+- OpenAI
+- Google
+- Anthropic
+- Meta
+- xAI
+- Common Terminology
+- LLM
+- Tokens
+- Context Window
+- Hallucination
+- Model Weights / Parameters
+- Fine-Tuning vs Prompt Engg.
+- RAG
+- Agents
+- Prompt Injection
+- AI vs AGI
+- LLM Configuration
+- Sampling Parameters
+- Temperature
+- Top-K
+- Top-P
+- Output Control
+- Max Tokens
+- Stop Sequences
+- Repetition Penalties
+- Frequency Penalty
+- Presence Penalty
+- Structured Outputs
+- Prompting Techniques
+- Zero-Shot Prompting
+- One-Shot / Few-Shot Prompting
+- System Prompting
+- Role Prompting
+- Contextual Prompting
+- System / Role / Contextual
+- Step-back Prompting
+- Chain of Thought (CoT) Prompting
+- Self-Consistency Prompting
+- Tree of Thoughts (ToT) Prompting
+- ReAct Prompting
+- Automatic Prompt Engineering
+- Use LLM to generate Prompts
+- AI Red Teaming
+- AI Red Teaming Roadmap
+- Prompting Best Practices
+- — Provide few-shot examples for structure or output style you need
+- — Keep your prompts short and concise
+- — Prioritize giving clearer instructions over adding constraints
+- — Control the maximum output length
+- — Use variables / placeholders in your prompts for easier configuration
+- — Experiment with input formats and writing styles
+- — Tune sampling (temperature, top-k, top-p) for determinism vs creativity
+- — Guard against prompt injection; sanitize user text
+- — Automate evaluation; integrate unit tests for outputs
+- — Document and track prompt versions
+- — Optimize for latency & cost in production pipelines
+- — Document decisions, failures, and learnings for future devs
+- — Delimit different sections with triple backticks or XML tags
+- — Ask for structured output if it helps e.g. JSON, XML, Markdown, CSV etc
+- Prompt Debiasing
+- Prompt Ensembling
+- LLM Self Evaluation
+- Calibrating LLMs
+- Improving Reliability
+- Continue learning with following roadmaps
+- AI Engineer Roadmap
+- AI Agents Roadmap
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

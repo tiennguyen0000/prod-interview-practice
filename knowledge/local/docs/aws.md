@@ -1,0 +1,118 @@
+# AWS
+
+Source ID: aws
+Knowledge Type: roadmap-detail
+Label Count: 111
+
+Labels:
+- AWS
+- Introduction
+- What is Cloud Computing?
+- IaaS vs PaaS vs SaaS
+- Public vs Private vs Hybrid Cloud
+- AWS Global Infrastructure
+- Shared Responsibility Model
+- Well Architected Framework
+- Introduction to AWS
+- Start with Essential Services
+- EC2
+- Instance Types
+- CPU Credits
+- Storage / Volumes
+- Keypairs
+- Elastic IP
+- User Data Scripts
+- Purchasing Options
+- VPC
+- CIDR Blocks
+- Subnets
+- Route Tables
+- Security Groups
+- Internet Gateway
+- NAT Gateway
+- Private Subnet
+- Public Subnet
+- IAM
+- Policies
+- Users / User Groups
+- Roles
+- Identity-based
+- Resource-based
+- Instance Profiles
+- Assuming Roles
+- AWS has lots of services. You don't need to master all of them. This roadmap only covers an opinionated list of services to help you get started.
+- Step 1 - Essentials
+- Step 2 - Learn these next
+- Step 3 - Pick these after
+- Step 4 - Serverless
+- Best way to learn? Make a simple app and use the services listed above for deployment.
+- Auto-Scaling
+- AMIs
+- Launch Templates
+- Auto-Scaling Groups
+- Scaling Policies
+- Elastic Load Balancers
+- S3
+- Buckets / Objects
+- Bucket / Object Lifecycle
+- Storage Types
+- Standard
+- S3-IA
+- Glacier
+- SES
+- Sandbox / Sending Limits
+- Identity Verification
+- DKIM Setup
+- Feedback Handling
+- Configuration Sets
+- Sender Reputation
+- Dedicated IP
+- Route53
+- Hosted Zones
+- Routing Policies
+- Health Checks
+- Cloudwatch
+- Metrics
+- Events
+- Logs
+- RDS
+- DB Instances
+- Backup / Restore
+- General Purpose
+- Provisioned IOPS
+- Magnetic
+- DynamoDB
+- Tables / Items / Attributes
+- Primary Keys / Secondary Indexes
+- Data Modeling
+- Streams
+- Capacity Settings
+- Limits
+- DynamoDB Local
+- ElastiCache
+- Quotas
+- ECR
+- ECS
+- Clusters / ECS Container Agents
+- Tasks
+- Services
+- Launch Config / Autoscaling Groups
+- Fargate
+- EKS
+- Lambda
+- Creating / Invoking Functions
+- Layers
+- Custom Runtimes
+- Versioning / Aliases
+- Event Bridge / Scheduled Execution
+- Cold Start and Limitations
+- API Gateway
+- Lambda@Edge
+- Continue learning with following roadmaps
+- Kubernetes Roadmap
+- DevOps Roadmap
+- Cloudfront
+- Distributions
+- Invalidations
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

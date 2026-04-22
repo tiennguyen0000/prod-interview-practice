@@ -1,0 +1,154 @@
+# AI Agents
+
+Source ID: ai-agents
+Knowledge Type: roadmap-detail
+Label Count: 147
+
+Labels:
+- AI Agents
+- Visit the following relevant tracks
+- AI Engineer
+- Related Roadmaps
+- Basic Backend Development
+- Git and Terminal Usage
+- REST API Knowledge
+- Backend Beginner Roadmap
+- Git and GitHub Roadmap
+- API Design Roadmap
+- Learn the Pre-requisites
+- LLM Fundamentals
+- Transformer Models and LLMs
+- Model Mechanis
+- Tokenization
+- Context Windows
+- Token Based Pricing
+- Generation Controls
+- Temperature
+- Frequency Penalty
+- Presence Penalty
+- Top-p
+- Stopping Criteria
+- Open Weight Models
+- Closed Weight Models
+- Model Families and Licences
+- Streamed vs Unstreamed Responses
+- Reasoning vs Standard Models
+- Fine-tuning vs Prompt Engineering
+- Embeddings and Vector Search
+- Understand the Basics of RAG
+- Understand the Basics
+- Pricing of Common Models
+- AI Agents 101
+- What are AI Agents?
+- What are Tools?
+- Agent Loop
+- Perception / User Input
+- Reason and Plan
+- Acting / Tool Invocation
+- Observation & Reflection
+- 1
+- 2
+- 4
+- Example Usecases
+- Personal assistant
+- Code generation
+- Data analysis
+- Web Scraping / Crawling
+- NPC / Game AI
+- 3
+- Max Length
+- Prompt Engineering
+- What is Prompt Engineering
+- Be specific in what you want
+- Provide additional context
+- Use relevant technical terms
+- Use Examples in your Prompt
+- Iterate and Test your Prompts
+- Specify Length, format etc
+- Writing Good Prompts
+- Prompt Engineering Roadmap
+- Tools / Actions
+- Tool Definition
+- Name and Description
+- Input / Output Schema
+- Error Handling
+- Usage Examples
+- Examples of Tools
+- Web Search
+- Code Execution / REPL
+- Database Queries
+- API Requests
+- Email / Slack / SMS
+- File System Access
+- Agent Memory
+- What is Agent Memory?
+- Short Term Memory
+- Long Term Memory
+- Within Prompt
+- Vector DB / SQL / Custom
+- Episodic vs Semantic Memory
+- Maintaining Memory
+- RAG and Vector Databases
+- User Profile Storage
+- Summarization / Compression
+- Forgetting / Aging Strategies
+- Agent Architectures
+- ReAct (Reason + Act)
+- Model Context Protocol (MCP)
+- MCP Hosts
+- MCP Client
+- MCP Servers
+- Core Components
+- Creating MCP Servers
+- Deployment Modes
+- Local Desktop
+- Remote / Cloud
+- Chain of Thought (CoT)
+- RAG Agent
+- Common Architectures
+- Other Architecture Patterns
+- Planner Executor
+- DAG Agents
+- Tree-of-Thought
+- Building Agents
+- Manual (from scratch)
+- Direct LLM API calls
+- Implementing the agent loop
+- Parsing model output
+- Error & Rate-limit handling
+- LLM Native "Function Calling"
+- OpenAI Functions Calling
+- Gemini Function Calling
+- OpenAI Assistant API
+- Building Using Frameworks
+- Langchain
+- LlamaIndex
+- Haystack
+- AutoGen
+- CrewAI
+- Smol Depot
+- Anthropic Tool Use
+- Evaluation and Testing
+- Metrics to Track
+- Unit Testing for Individual Tools
+- Integration Testing for Flows
+- Human in the Loop Evaluation
+- LangSmith
+- Ragas
+- DeepEval
+- Frameworks
+- Structured logging & tracing
+- Debugging and Monitoring
+- Observability Tools
+- Helicone
+- LangFuse
+- openllmetry
+- Security & Ethics
+- Prompt Injection / Jailbreaks
+- Tool sandboxing / Permissioning
+- Data Privacy + PII Redaction
+- Bias & Toxicity Guardrails
+- Safety + Red Team Testing
+- AI & Data Scientist
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

@@ -1,0 +1,208 @@
+# Golang
+
+Source ID: golang
+Knowledge Type: roadmap-detail
+Label Count: 201
+
+Labels:
+- Go
+- Introduction to Go
+- Why use Go
+- History of Go
+- Related Roadmaps
+- Setting up the Environment
+- Visit the following roadmaps to keep learning
+- Hello World in Go
+- `go` command
+- Backend
+- Language Basics
+- Variables & Constants
+- var vs :=
+- Zero Values
+- const and iota
+- Scope and Shadowing
+- Data Types
+- Boolean
+- Numeric Types
+- Integers (Signed, Unsigned)
+- Floating Points
+- Complex Numbers
+- Runes
+- Strings
+- Raw String Literals
+- Interpreted String Literals
+- Type Conversion
+- Commands & Docs
+- Composite Types
+- Arrays
+- Slices
+- Capacity and Growth
+- make()
+- Slice to Array Conversion
+- Array to Slice Conversion
+- Maps
+- Comma-Ok Idiom
+- Structs
+- Struct Tags & JSON
+- Embedding Structs
+- Conditionals
+- if
+- if-else
+- switch
+- Loops
+- for loop
+- for range
+- Iterating Maps
+- Iterating Strings
+- break
+- continue
+- goto (discouraged)
+- Functions
+- Functions Basics
+- Variadic Functions
+- Multiple Return Values
+- Anonymous Functions
+- Closures
+- Named Return Values
+- Call by Value
+- Pointers
+- Pointers Basics
+- Pointers with Structs
+- With Maps & Slices
+- Memory Management
+- Garbage Collection
+- Get a Brief Overview
+- Methods and Interfaces
+- Methods vs Functions
+- Pointer Receivers
+- Value Receivers
+- Interfaces
+- Empty Interfaces
+- Embedding Interfaces
+- Type Assertions
+- Type Switch
+- Interfaces Basics
+- Generics
+- Why Generics?
+- Generic Functions
+- Generic Types / Interfaces
+- Type Constraints
+- Type Inference
+- Error Handling
+- Error Handling Basics
+- `error` interface
+- errors.New
+- fmt.Errorf
+- Wrapping/Unwrapping Errors
+- Sentinel Errors
+- `panic` and `recover`
+- Stack Traces & Debugging
+- Code Organization
+- Modules & Dependencies
+- go mod init
+- go mod tidy
+- go mod vendor
+- Packages
+- Package Import Rules
+- Using 3rd Party Packages
+- Publishing Modules
+- Goroutines
+- Channels
+- Buffered vs Unbuffered
+- Select Statement
+- Worker Pools
+- `sync` Package
+- Mutexes
+- WaitGroups
+- `context` Package
+- Deadlines & Cancellations
+- Common Usecases
+- Concurrency Patterns
+- fan-in
+- fan-out
+- pipeline
+- Race Detection
+- Standard Library
+- I/O & File Handling
+- flag
+- time
+- encoding/json
+- os
+- bufio
+- slog
+- regexp
+- go:embed for embedding
+- Testing & Benchmarking
+- `testing` package basics
+- Table-driven Tests
+- Mocks and Stubs
+- `httptest` for HTTP Tests
+- Benchmarks
+- Coverage
+- Ecosystem & Popular Libraries
+- Building CLIs
+- Cobra
+- urfave/cli
+- bubbletea
+- Web Development
+- net/http (standard)
+- Frameworks (Optional)
+- gin
+- echo
+- fiber
+- beego
+- gRPC & Protocol Buffers
+- ORMs & DB Access
+- pgx
+- GORM
+- Logging
+- Zerolog
+- Zap
+- Realtime Communication
+- Melody
+- Centrifugo
+- Go Toolchain and Tools
+- go run
+- Core Go Commands
+- go build
+- go install
+- go fmt
+- go mod
+- go test
+- go clean
+- go doc
+- go version
+- Code Generation / Build Tags
+- go generate
+- Build Tags
+- Code Quality and Analysis
+- go vet
+- goimports
+- Linters
+- revive
+- staticcheck
+- golangci-lint
+- Security
+- govulncheck
+- Performance and Debugging
+- pprof
+- trace
+- Race Detector
+- Deployment & Tooling
+- Cross-compilation
+- Building Executables
+- Advanced Topics
+- Memory Mgmt. in Depth
+- Escape Analysis
+- Reflection
+- Unsafe Package
+- Build Constraints & Tags
+- CGO Basics
+- Compiler & Linker Flags
+- Plugins & Dynamic Loading
+- DevOps
+- Docker
+- Kubernetes
+- Concurrency
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

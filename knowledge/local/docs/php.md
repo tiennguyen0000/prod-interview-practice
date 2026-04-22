@@ -1,0 +1,160 @@
+# PHP
+
+Source ID: php
+Knowledge Type: roadmap-detail
+Label Count: 153
+
+Labels:
+- PHP
+- Introduction to PHP
+- Visit the following relevant tracks to learn more
+- Backend
+- System Design
+- Evolution and History
+- DevOps
+- Related Roadmaps
+- PHP Versions and Features
+- What is PHP?
+- Development Environment
+- Installing PHP
+- WAMP
+- XAMPP
+- MAMP
+- LAMP
+- Local Server
+- Learn the Fundamentals
+- Basic PHP Syntax
+- Variables and Scope
+- Data Types
+- echo
+- print
+- var_dump
+- print_r
+- Output and Debugging
+- Casting Data Types
+- Arrays
+- Indexed Arrays
+- Associative Arrays
+- Multi-dimensional Arrays
+- Conditionals
+- if/else
+- switch
+- match
+- Null Coalescing Operator
+- Null Safe Operator
+- Loops
+- Constants
+- Functions
+- Function Declaration
+- Parameters / Return Values
+- Default / Optional Params
+- Named Arguments
+- Anonymous Functions
+- Arrow Functions
+- Callback Functions
+- Recursion
+- Variadic Functions
+- File Handling
+- require
+- require_once
+- include
+- include_once
+- Include and Require Files
+- Writing Files
+- Reading Files
+- File Permissions
+- File Operations
+- JSON Processing
+- CSV Processing
+- XML Processing
+- HTTP / Request Handling
+- HTTP Methods
+- $_GET
+- $_POST
+- $_REQUEST
+- $_SERVER
+- Super Global Variables
+- Form Processing
+- File Uploads
+- State Management
+- Cookies
+- Sessions
+- Input Validation
+- XSS Prevention
+- SQL Injection
+- CSRF Protection
+- Password Hashing
+- Auth Mechanisms
+- Sanitization Techniques
+- Basics of Security
+- Working with Databases
+- PDO
+- MySQLi
+- Database Connectivity
+- Object-Relational Mapping (ORM)
+- Database Transactions
+- Connection Pooling
+- Performance Optimization
+- Database Migrations
+- Advanced Database Techniques
+- Object Oriented Programming
+- Classes and Objects
+- Constructor / Destructor
+- Properties and Methods
+- Access Specifiers
+- Static Methods and Properties
+- Inheritance
+- OOP Fundamentals
+- More OOP Concepts
+- Polymorphism
+- Abstract classes
+- Interfaces
+- Traits
+- Namespaces
+- Magic methods
+- Dependency injection
+- Type Declarations
+- Frameworks & Tools
+- Laravel
+- Symfony
+- Popular Frameworks
+- Composer
+- Packagist
+- Autoloading
+- Package Management
+- PHPUnit
+- Pest
+- Testing Tools
+- Style Tools
+- PHPCodeSniffer
+- PHP CS Fixer
+- Static Analysis
+- PHPStan
+- Phan
+- Psalm
+- External Integrations
+- cURL
+- Guzzle
+- PHP-FIG
+- PSR Standards
+- Advanced PHP Topics
+- Profiling Techniques
+- Caching Strategies
+- Memory Management
+- Configuration Tuning
+- Opcode Caching
+- Executing System Commands
+- Process Control
+- Environment Variables
+- Configuration Files
+- System Interactions
+- Debugging Tools
+- Xdebug
+- Zend Debugger
+- Web Servers
+- Apache
+- Nginx
+- PHP-FPM
+- Visit DevOps Beginner Roadmap
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

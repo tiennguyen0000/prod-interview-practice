@@ -1,0 +1,91 @@
+# AI Data Scientist
+
+Source ID: ai-data-scientist
+Knowledge Type: roadmap-detail
+Label Count: 84
+
+Labels:
+- AI and Data Scientist
+- Mathematics
+- Statistics
+- Linear Algebra, Calculus, Mathematical Analysis
+- Mathematics for Machine Learning
+- Differential Calculus
+- Coursera: Algebra and Differential Calculus
+- Statistics, CLT
+- Coursera: Introduction to Statistics
+- Hypothesis Testing
+- Coursera: Hypothesis Testing
+- Probability and Sampling
+- Coursera: Probability and Statistics
+- AB Testing
+- Practitioner's Guide to Statistical Tests
+- Experiment Design Article
+- Increasing Test Sensitivity
+- Minimum Detectable Effect
+- Paper: Improving Test Sensitivity
+- Paper: Improving Sensitivity (CUPED)
+- CUPED at Booking.com
+- Doordash: CUPAC
+- Netflix: Stratification
+- Ratio Metrics
+- Microsoft: Delta Method in Metric Analytics
+- Paper: Ratio Metrics
+- 1
+- 2
+- 3
+- Econometrics
+- >
+- V
+- <
+- ^
+- Pre-requisites of Econometrics
+- Fundamentals of Econometrics
+- Regression, Timeseries, Fitting Distributions
+- Intro to Econometrics
+- Coursera: Econometrics
+- Kaggle: Learn Time Series
+- Kaggle: Time Series Basics
+- ARIMA model for Time Series
+- Time Series Models
+- Forecasting Task with Solution
+- Coursera: Linear Regression
+- Coding
+- 4
+- Learn Python Programming Language
+- Learn Python: Kaggle
+- Google's Python Class
+- Data Structures and Algorithms (Python)
+- Study Plans - Leetcode
+- Algorithmic Excercises
+- Algorithms Specialization
+- Learn SQL
+- SQL Tutorial
+- Exploratory Data Analysis
+- 5
+- Data understanding, Data Analysis and Visualization
+- Exploratory Data Analysis with Python and Pandas
+- Exploratory Data Analysis for Machine Learning
+- Exploratory Data Analysis with Seaborn
+- Machine Learning
+- 6
+- Classic ML (Sup., Unsup.), Advanced ML (Ensembles, NNs)
+- Open Machine Learning Course - Open Data Science
+- Machine Learning Specialization
+- Pattern Recognition & ML by Christopher m. Bishop
+- GitHub repository with notes & code from the eBook above
+- Deep Learning
+- 7
+- Fully Connected, CNN, RNN, LSTM, Transformers, TL
+- Deep Learning Specialization
+- Deep Learning Book
+- Attention is all you need
+- The Illustrated Transformer
+- 8
+- MLOps
+- MLOps Specialization
+- Deployment Models, CI/CD
+- Related Roadmaps
+- Keep Learning
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

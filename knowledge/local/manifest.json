@@ -1,0 +1,14 @@
+{
+  "source_file": "details.json",
+  "knowledge_type": "roadmap_detail_bundle",
+  "generated_at_utc": "2026-04-21T13:51:10.744608+00:00",
+  "document_count": 91,
+  "chunk_count": 517,
+  "chunk_label_count": 24,
+  "max_label_length": 240,
+  "artifacts": {
+    "documents_jsonl": "documents.jsonl",
+    "chunks_jsonl": "chunks.jsonl",
+    "docs_dir": "docs/"
+  }
+}

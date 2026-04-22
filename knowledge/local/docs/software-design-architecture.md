@@ -1,0 +1,103 @@
+# Software Design Architecture
+
+Source ID: software-design-architecture
+Knowledge Type: roadmap-detail
+Label Count: 96
+
+Labels:
+- Software Design & Architecture
+- Clean Code
+- Programming Paradigms
+- Object Oriented Programming
+- Design Principles
+- Design Patterns
+- Architectural Principles
+- Architectural Styles
+- Architectural Patterns
+- Enterprise Patterns
+- Minimap of Topics
+- Backend Developer Roadmap
+- Also visit Khalil's guide covering how to learn Software Design & Architecture
+- Software Design and Architecture
+- Clean Code Principles
+- Be consistent
+- Meaningful names over comments
+- Indentation and Code Style
+- Keep methods / classes / files small
+- Pure functions
+- Minimize cyclomatic complexity
+- Avoid passing nulls, booleans
+- Keep framework code distant
+- Use correct constructs
+- Tests should be fast and independent
+- Organize code by actor it belongs to
+- Command query separation
+- Keep it simple and refactor often
+- Structured Programming
+- Functional Programming
+- Model-Driven Design
+- Domain Models
+- Class Variants
+- Layered Architectures
+- Domain Language
+- Anemic Models
+- Abstract Classes
+- Concrete Classes
+- Scope / Visibility
+- Interfaces
+- Inheritance
+- Polymorphism
+- Abstraction
+- Encapsulation
+- Composition over Inheritance
+- Primary Principles
+- Paradigm Features
+- Encapsulate what varies
+- Program against abstractions
+- Hollywood Principle
+- Law of Demeter
+- Tell, don't ask
+- SOLID
+- DRY
+- YAGNI
+- GoF Design Patterns
+- PoSA Patterns
+- Component Principles
+- Policy vs Detail
+- Coupling and Cohesion
+- Boundaries
+- Messaging
+- Event-Driven
+- Publish-Subscribe
+- Distributed
+- Client-Server
+- Peer-to-Peer
+- Structural
+- Component-Based
+- Monolithic
+- Layered
+- Domain-Driven Design
+- Model-View Controller
+- Microservices
+- Blackboard Pattern
+- Microkernel
+- Serverless Architecture
+- Message Queues / Streams
+- Event Sourcing
+- SOA
+- CQRS
+- DTOs
+- Identity Maps
+- Usecases
+- Repositories
+- Mappers
+- Transaction Script
+- Commands / Queries
+- Value Objects
+- Entities
+- ORMs
+- Continue learning with following roadmaps
+- Backend
+- System Design
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

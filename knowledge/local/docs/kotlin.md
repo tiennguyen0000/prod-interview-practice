@@ -1,0 +1,177 @@
+# Kotlin
+
+Source ID: kotlin
+Knowledge Type: roadmap-detail
+Label Count: 170
+
+Labels:
+- Kotlin
+- Introduction to Kotlin
+- Why use Kotlin
+- History of Kotlin
+- Related Roadmaps
+- Java Interoperability
+- Language Basics
+- val vs var
+- Variables
+- Integers
+- Strings
+- Floats
+- Arrays
+- Unsigned Integers
+- Type Inference
+- Booleans
+- Type Checks & Casts
+- Characters
+- Data types
+- print & println
+- String Templates
+- Printing data
+- Lists
+- Maps
+- Sets
+- Collections
+- Ranges
+- Progressions
+- if
+- when
+- Conditional Expressions
+- for
+- Label Loops
+- while
+- Loops
+- Throwing Exceptions
+- Catching Exceptions
+- Control Flow
+- Exceptions
+- Functions
+- Lambda Functions
+- parameters
+- Local Functions
+- Member Functions
+- varargs
+- Higher-order Functions﻿
+- Standard functions
+- return
+- Tail-recursive Functions
+- Anonymous Functions
+- Extension Functions
+- Function Types
+- Collection Operations
+- read-only vs mutable
+- Sequences
+- Iterators
+- Transformations
+- Retrieving Collection Parts
+- Filtering
+- Retrieving single elements
+- plus & minus Operators
+- Ordering
+- Grouping
+- Aggregate Operations
+- main Function
+- Comments
+- Collection-specific Operations
+- Classes & Objects
+- Creating Instances
+- Class Members
+- Defining Classess
+- Abstract Class
+- Interfaces
+- Constructors
+- Methods
+- Properties
+- Nested & Inner Classes
+- Object Declarations
+- Property Delegates
+- Inheritance
+- Visibility Modifiers
+- Data Classes
+- Sealed Class
+- Class Generics
+- Enum Class
+- Inline Class
+- Type Aliases
+- Null Safety
+- Nullable vs Non-nullable
+- Nullability Check Operators
+- What is Null Safety?
+- Safe Casts
+- Async Programming
+- Coroutines
+- Suspending Functions
+- Coroutines Builders
+- Coroutines Behavior
+- Asynchronous Flow
+- Coroutines Best practices
+- Packages & Ecosystem
+- Understanding Packages
+- Importing Packages
+- More on Classes & Objects
+- Standard Library
+- Default Imports
+- Opt-in Requirements
+- Gradle
+- Kotlin Libraries
+- Test Library
+- Serialization
+- I/O Library
+- Date & Time
+- JVM Metadata
+- Gradle Pluggins
+- Build Tools
+- Maven
+- Build Tool API
+- Documentation
+- Dokka
+- KDoc
+- CI/CD Tools
+- TeamCity
+- Kotlin Platforms
+- Server-side Apps
+- Kotlin/JavaScript
+- Kotlin/WASM
+- Kotlin Multiplatform
+- AI Development
+- IntelliJ IDEA
+- Android Studio
+- IDEs
+- Kotline Notebook
+- Visit the following roadmaps to keep learning
+- Android
+- Java
+- Full Stack
+- Basic Types
+- Setting up the Environment
+- Code Organization
+- break & continue
+- Competitive Programming
+- I/O
+- Writing & Reading Files
+- Buffered Streams
+- Creating Files
+- Kotlin/Java
+- Java from Kotlin
+- Kotlin from Java
+- Spring Boot
+- Compose Multiplatform
+- Kotlin/Native
+- Kotlin Scripting
+- C Interoperability
+- Swift/Objective-C Interop.
+- Android SDK
+- Android Jetpack
+- Kotlin Applications
+- Ktor
+- Spring
+- Quarkus
+- Vert.x
+- Popular Frameworks
+- Data Analysis
+- Kotlin Notebooks
+- Kotlin DataFrame
+- Kandy
+- Koog
+- Android Development
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

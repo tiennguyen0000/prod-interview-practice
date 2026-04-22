@@ -1,0 +1,82 @@
+# Graphql
+
+Source ID: graphql
+Knowledge Type: roadmap-detail
+Label Count: 75
+
+Labels:
+- Int, Float, String, Boolean, ID
+- GraphQL
+- Introduction
+- What is GraphQL
+- Problems GraphQL Solves
+- Related Roadmaps
+- Thinking in Graphs
+- GraphQL Queries
+- For ecosystem and more, check these other tracks involving GraphQL
+- Frontend Roadmap
+- GraphQL on Frontend
+- GraphQL on Backend
+- What are Queries?
+- Fields
+- Aliases
+- Arguments
+- Directives
+- Variables
+- Fragments
+- Mutations
+- What are Mutations?
+- Multiple Fields in Mutation
+- Operation Name
+- Subscriptions
+- What are Subscriptions
+- Event Based Subscriptions
+- Live Queries
+- @defer / @stream directives
+- Schema
+- Type System
+- Scalars
+- Enums
+- Interfaces
+- Lists
+- Objects
+- Unions
+- Validation
+- Execution
+- Root Fields
+- Resolvers
+- Synchronous
+- Asynchronous
+- Scalar Coercion
+- Producing the Result
+- Serving over Internet
+- GraphQL Over HTTP
+- GraphQL Over HTTP Spec
+- Caching
+- Batching
+- Authorization
+- GraphQL Over WebSockets
+- Specification
+- Realtime
+- GraphQL Over SSE
+- Pagination
+- Implementations
+- GraphQL.js
+- GraphQL Go
+- Go Implementation
+- JavaScript Implementation
+- GraphQL Java
+- Java Implementation
+- Servers
+- JavaScript
+- graphql-http
+- GraphQL Yoga
+- Apollo Server
+- mercurius
+- Clients
+- Relay
+- Apollo Client
+- Urql
+- Backend Roadmap
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

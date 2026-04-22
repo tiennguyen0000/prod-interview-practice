@@ -1,0 +1,122 @@
+# Flutter
+
+Source ID: flutter
+Knowledge Type: roadmap-detail
+Label Count: 115
+
+Labels:
+- Flutter
+- Basics of Dart
+- Dart Pad
+- Continue learning with these following relevant tracks
+- React Native
+- Android
+- Variables
+- Built-in Types
+- Functions
+- Operators
+- Control Flow Statements
+- Development Environment
+- Flutter CLI
+- FVM
+- IDEs
+- VS Code
+- Android Studio
+- IntelliJ Idea
+- Widgets
+- Responsive Widgets
+- Inherited Widgets
+- Stateless Widgets
+- Stateful Widgets
+- Styled Widgets
+- Material Widgets
+- Cupertino Widgets
+- Working with Assets
+- Fonts
+- Images
+- Other File Types
+- Version Control Systems
+- Git
+- Repo Hosting Services
+- GitHub
+- Design Principles
+- Dependency Injection
+- Design Patterns
+- SOLID Principles
+- OOP
+- Package Managers
+- pub.dev
+- flutter pub / dart pub
+- Working with APIs
+- JSON Serialize / Deserialize
+- Web Sockets
+- GraphQL
+- RESTful APIs
+- Storage
+- SQLite
+- Shared Preferences
+- Firebase
+- Authentication
+- Firestore
+- Push Notifications
+- Remote Config
+- Cloud Functions
+- Advanced Dart
+- Core Libraries
+- Lists
+- Streams
+- Futures
+- Collections
+- Lambdas
+- Functional Programming
+- Isolates
+- Async / Await
+- State Management
+- ChangeNotifier
+- ValueNotifier
+- Redux
+- Riverpod
+- BLoC
+- Provider
+- GetX
+- Reactive Programming
+- RxDart
+- Animations
+- Animation Controller
+- Animated Builder
+- Animated Widget
+- Curved Animation
+- Hero
+- Opacity
+- Testing
+- Unit Testing
+- Widget Testing
+- Integration Testing
+- TDD
+- BDD
+- Dev Tools
+- Flutter Inspector
+- Flutter Outline
+- Memory Allocation
+- Flutter Internals
+- Render Objects
+- 3 Trees
+- Immutability
+- CI / CD
+- Fast Lane
+- Codemagic
+- Bitrise
+- GitHub Actions
+- Firebase App Dist
+- Analytics
+- Segment
+- Mix Panel
+- Firebase Analytics
+- Google Analytics
+- Deployment
+- Guidelines & Protocols
+- AppStore
+- Playstore
+- iOS
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

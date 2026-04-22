@@ -1,0 +1,116 @@
+# Frontend
+
+Source ID: frontend
+Knowledge Type: roadmap-detail
+Label Count: 109
+
+Labels:
+- Continue Learning with following relevant tracks
+- Front-end
+- Internet
+- How does the internet work?
+- What is HTTP?
+- What is Domain Name?
+- What is hosting?
+- DNS and how it works?
+- Browsers and how they work?
+- HTML
+- CSS
+- JavaScript
+- VCS Hosting
+- Version Control
+- Git
+- Package Managers
+- GitHub
+- GitLab
+- yarn
+- pnpm
+- npm
+- Learn a Framework
+- Angular
+- Vue.js
+- React
+- Svelte
+- Solid JS
+- CSS Frameworks
+- Tailwind
+- Linters & Formatters
+- Module Bundlers
+- Parcel
+- Rollup
+- esbuild
+- Vite
+- Prettier
+- ESLint
+- Testing
+- Vitest
+- Jest
+- Playwright
+- Cypress
+- Auth Strategies
+- Web Security
+- CORS
+- HTTPS
+- CSP
+- OWASP Risks
+- Web Components
+- Type Checkers
+- Custom Elements
+- HTML Templates
+- Shadow DOM
+- SSR
+- react-router
+- Next.js
+- Nuxt.js
+- Svelte Kit
+- GraphQL
+- Apollo
+- Relay Modern
+- SSG
+- Vuepress
+- Astro
+- Eleventy
+- PWAs
+- Mobile Apps
+- React Native
+- Flutter
+- Ionic
+- Desktop Apps
+- Nodejs
+- Electron
+- Tauri
+- SWC
+- Fullstack
+- Visit Beginner Friendly Version
+- Related Roadmaps
+- HTML, CSS and JavaScript are the backbone of web development. Make sure to practice by building lots of projects.
+- Beginner Project Ideas
+- Bun
+- At this point, you should be able to build modern vanilla JS frontend applications.
+- Intermediate Project Ideas
+- Biome
+- Rolldown
+- At this point you should have the expertise of an intermediate level frontend developer. Keep practicing and sharpening your skills.
+- Advanced Project Ideas
+- Tanstack Start
+- Deployment
+- GitHub Pages
+- Vercel
+- Cloudflare
+- Netlify
+- Railway
+- Render
+- Performance
+- Lighthouse
+- DevTools Usage
+- Service Workers
+- Streamed Responses
+- Design Systems
+- Web APIs
+- Accessibility
+- Backend
+- Design System
+- TypeScript
+- Cache-Control
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

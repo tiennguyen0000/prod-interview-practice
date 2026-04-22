@@ -1,0 +1,130 @@
+# SQL
+
+Source ID: sql
+Knowledge Type: roadmap-detail
+Label Count: 123
+
+Labels:
+- Have a look at the following related roadmaps
+- Backend
+- MongoDB
+- What are Relational Databases?
+- RDBMS Benefits and Limitations
+- SQL
+- Learn the Basics
+- PostgreSQL
+- SQL vs NoSQL Databases
+- Basic SQL Syntax
+- SQL Keywords
+- Data Types
+- Operators
+- SELECT
+- INSERT
+- UPDATE
+- DELETE
+- Statements
+- Data Definition Language (DDL)
+- Truncate Table
+- Alter Table
+- Create Table
+- Drop Table
+- Data Manipulation Language (DML)
+- Select
+- FROM
+- WHERE
+- ORDER BY
+- GROUP BY
+- HAVING
+- JOINs
+- Aggregate Queries
+- SUM
+- COUNT
+- AVG
+- MIN
+- MAX
+- Data Constraints
+- Primary Key
+- Foreign Key
+- Unique
+- NOT NULL
+- CHECK
+- JOIN Queries
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- FULL OUTER JOIN
+- Self Join
+- Cross Join
+- Subqueries
+- Scalar
+- Column
+- Row
+- Table
+- Different Types
+- Nested Subqueries
+- Correlated Subqueries
+- Advanced Functions
+- FLOOR
+- ABS
+- MOD
+- ROUND
+- CEILING
+- Numeric Functions
+- CONCAT
+- LENGTH
+- SUBSTRING
+- REPLACE
+- UPPER
+- LOWER
+- String Functions
+- CASE
+- NULLIF
+- COALESCE
+- Conditional
+- DATE
+- TIME
+- TIMESTAMP
+- DATEPART
+- DATEADD
+- Date and Time
+- Views
+- Creating Views
+- Modifying Views
+- Dropping Views
+- Indexes
+- Managing Indexes
+- Query Optimization
+- Transactions
+- BEGIN
+- COMMIT
+- ROLLBACK
+- SAVEPOINT
+- ACID
+- Transaction Isolation Levels
+- Data Integrity & Security
+- Data Integrity Constraints
+- GRANT and Revoke
+- DB Security Best Practices
+- Stored Procedures & Functions
+- Performance Optimization
+- Using Indexes
+- Optimizing Joins
+- Reducing Subqueries
+- Selective Projection
+- Query Optimization Techniques
+- Query Analysis Techniques
+- Advanced SQL
+- Recursive Queries
+- Pivot / Unpivot Operations
+- Window Functions
+- Common Table Expressions
+- Dynamic SQL
+- Row_number
+- rank
+- dense_rank
+- lead
+- lag
+- We just launched our premium SQL course, check it out below
+- NEW / Premium SQL Course
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

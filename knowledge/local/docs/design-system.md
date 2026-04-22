@@ -1,0 +1,142 @@
+# Design System
+
+Source ID: design-system
+Knowledge Type: roadmap-detail
+Label Count: 135
+
+Labels:
+- Design System
+- Understand the Basics
+- What is a Design System?
+- Need of Design System
+- Related Roadmaps
+- Design System vs Component Library
+- Visit the following roadmaps to keep learning
+- Frontend
+- What is Atomic Design
+- Stakeholders Involved in Building
+- Backend
+- Design System Examples
+- Terminology
+- Component
+- Component Library
+- Design Language
+- Governance
+- Guidelines
+- Pattern
+- Pilot
+- Token
+- UI Kit
+- Making a Design System
+- Making it from Scratch
+- Making it from Existing Design
+- Existing Design Analysis
+- Performing a Visual Audit
+- Identify Existing Design Process
+- Identify Design Elements
+- Icons
+- Visual Forms
+- Sizing
+- Spaces
+- Color
+- Typography
+- Identify Components
+- Avatar
+- Badges
+- Banners
+- Buttons
+- Cards
+- Dropdowns
+- Forms
+- ...other
+- A/B Tests & Experiments
+- Regional Requirements
+- Documentation
+- Creating Design Language
+- If building from existing design
+- Writing Guidelines
+- Tone of Voice
+- Design Principles
+- Vision
+- Brand
+- Monochrome Version
+- Small Use Guidance
+- Placement Guidance
+- Usage Guidance
+- File Formats
+- Logo
+- Accessibility
+- User Onboarding
+- Microcopy Guidelines
+- Defining Design Tokens
+- Functional Colors
+- Dark Mode
+- Colors
+- Units
+- Grid
+- Breakpoints
+- Spacking
+- Layout
+- Responsiveness
+- Grid Relation
+- Readability
+- Performance
+- Iconography
+- Style
+- Naming
+- Sizes
+- Keywords
+- Reserved Icons
+- Creating Core Components
+- Input Text
+- Banner
+- Badge
+- Button
+- Card
+- Carousel
+- Dropdown
+- Icon
+- Input Checkbox
+- Input Radio
+- Input Switch
+- Select
+- Textarea
+- List
+- Loading Indicator
+- Modal
+- Tabs
+- Toast
+- Tooltip
+- Tooling
+- Design
+- Design Editor
+- Plugins
+- Version Control
+- Contribution Guidelines
+- Development
+- Component Catalog
+- Code Style
+- Unit Testing
+- Accessibility Testing
+- Semantic Versioning
+- Release Strategy
+- Commit Guidelines
+- PR Templates
+- Project Management
+- Task Management
+- Roadmap
+- Milestones
+- Ticketing
+- Analytics
+- Component Analytics
+- Logging
+- Tooling Analytics
+- Service and Health Metrics
+- Communications
+- Community Meetings
+- Communication Channel
+- Open Hours
+- FAQs
+- UX Design
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

@@ -1,0 +1,98 @@
+# Python
+
+Source ID: python
+Knowledge Type: roadmap-detail
+Label Count: 91
+
+Labels:
+- Python
+- Related Roadmaps
+- Have a look at the following related roadmaps
+- Backend
+- AI / Data Science
+- Learn the Basics
+- Basic Syntax
+- Variables and Data Types
+- Conditionals
+- Type Casting
+- Exceptions
+- Functions, Builtin Functions
+- Lists
+- Tuples
+- Sets
+- Dictionaries
+- Loops
+- Arrays and Linked Lists
+- Heaps, Stacks and Queues
+- Hash Tables
+- Binary Search Tree
+- Recursion
+- Sorting Algorithms
+- Modules
+- Data Structures & Algorithms
+- Builtin
+- Custom
+- Lambdas
+- Decorators
+- Iterators
+- Regular Expressions
+- Object Oriented Programming
+- Classes
+- Inheritance
+- Methods, Dunder
+- Package Managers
+- PyPI
+- Pip
+- Conda
+- Poetry
+- List Comprehensions
+- Generator Expressions
+- Paradigms
+- Context Manager
+- Learn a Framework
+- Synchronous
+- Pyramid
+- Plotly Dash
+- Asynchronous
+- gevent
+- aiohttp
+- Tornado
+- Sanic
+- Synchronous + Asynchronous
+- Fast API
+- Django
+- Flask
+- Concurrency
+- GIL
+- Threading
+- Multiprocessing
+- Asynchrony
+- uv
+- pyproject.toml
+- Configuration
+- Pipenv
+- virtualenv
+- pyenv
+- Environments
+- Static Typing
+- Pydantic
+- mypy
+- pyright
+- pyre
+- Code Formatting
+- ruff
+- black
+- yapf
+- Documentation
+- Sphinx
+- Common Packages
+- Testing
+- doctest
+- nose
+- pytest
+- unittest / pyUnit
+- typing
+- tox
+- DevOps
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

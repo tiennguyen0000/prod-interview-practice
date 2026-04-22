@@ -1,0 +1,171 @@
+# Machine Learning
+
+Source ID: machine-learning
+Knowledge Type: roadmap-detail
+Label Count: 164
+
+Labels:
+- Programming Fundamentals
+- Machine Learning
+- Pre-requisites
+- Python Roadmap
+- Related Roadmaps
+- Introduction
+- ML Engineer vs AI Engineer
+- Skills and Responsibilities
+- What is an ML Engineer?
+- Mathematical Foundations
+- Linear Algebra
+- Calculus
+- Chain rule of derivation
+- Gradient, Jacobian, Hessian
+- Derivatives, Partial Derivatives
+- Scalars, Vectors, Tensors
+- Singular Value Decomposition
+- Matrix & Matrix Operations
+- Eigenvalues, Diagonalization
+- Determinants, inverse of Matrix
+- Statistics
+- Basics of Probability
+- Descriptive Statistics
+- Basic concepts
+- Types of Distribution
+- Random Variances, PDFs
+- Bayes Theorem
+- Inferential Statistics
+- Graphs & Charts
+- Probability
+- Discrete Mathematics
+- Python
+- Basic Syntax
+- Variables and Data Types
+- Conditionals
+- Data Structures
+- Exceptions
+- Functions, Builtin Functions
+- Loops
+- Object Oriented Programming
+- Essential libraries
+- Numpy
+- Pandas
+- Matplotlib
+- Seaborn
+- Data Collection
+- Data Sources
+- Databases (SQL, No-SQL)
+- Internet
+- APIs
+- Mobile Apps
+- IoT
+- Data Formats
+- JSON
+- Parquet
+- CSV
+- Excel
+- Other Data Formats
+- Data Cleaning
+- Preprocessing Techniques
+- Dimensionality Reduction
+- Feature Engineering
+- Feature Selection
+- Feature Scaling & Normalization
+- Types of Machine Learning
+- Unsupervised Learning
+- Semi-supervised Learning
+- Supervised Learning
+- Reinforcement Learning
+- Self-supervised Learning
+- What is Machine Learning?
+- What is Supervised Learning?
+- Classification
+- Logistic Regression
+- Support Vector Machines
+- K-Nearest Neighbors (KNN)
+- Gradient Boosting Machines
+- Decision Trees, Random Forest
+- Regression
+- Linear Regression
+- Polynomial Regression
+- What is Unsupervised Learning?
+- Clustering
+- Overlapping
+- Hierarchical
+- Exclusive
+- Probabilistic
+- Autoencoders
+- Principal Component Analysis
+- What is Reinforcement Learning?
+- Policy Gradient
+- Actor-Critic Methods
+- Deep-Q Networks
+- Q-Learning
+- Model Evaluation
+- What is Model Evaluation?
+- Metrics to Evaluate
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
+- Log Loss
+- Confusion Matrix
+- Deep Learning
+- Forward propagation
+- Back Propagation
+- Perceptron, Multi-layer Perceptrons
+- Activation Functions
+- Neural Network (NN) Basics
+- Loss Functions
+- Scikit-learn
+- Ridge
+- Lasso
+- Validation Techniques
+- LOOCV
+- K-Fold Cross Validation
+- Deep Learning Architectures
+- Convolutional Neural Network
+- Pooling
+- Padding
+- Convolution
+- Strides
+- Applications of CNNs
+- Image Classification
+- Image Segmentation
+- Image & Video Recognition
+- Recommendation Systems
+- Recurrent Neural Networks
+- RNN
+- GRU
+- LSMT
+- Attention Mechanisms
+- Transformers
+- Multi-head Attention
+- Self-Attention
+- Generative Adversarial Networks
+- Advanced Concepts in ML
+- Natural Language Processing
+- Tokenization
+- Lemmatization
+- Stemming
+- Embeddings
+- Attention Models
+- Also visit the following related roadmaps
+- AI & Data Scientist
+- MLOps
+- AI Engineer
+- AI Agents
+- Explainable AI
+- Train - Test Data
+- Data Preparation
+- Data Loading
+- Tuning
+- Prediction
+- Model Selection
+- Deep Learning Libraries
+- TensorFlow
+- Keras
+- PyTorch
+- ElasticNet Regularization
+- Why is it important?
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh

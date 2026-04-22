@@ -1,0 +1,149 @@
+# Qa
+
+Source ID: qa
+Knowledge Type: roadmap-detail
+Label Count: 142
+
+Labels:
+- QA Engineer
+- Related Roadmaps
+- Learn the Fundamentals
+- Test Oracles
+- Test Prioritization
+- Manage your Testing
+- qTest
+- TestRail
+- TestLink
+- Zephyr
+- What is Quality Assurance?
+- QA Mindset
+- Testing Approaches
+- White Box Testing
+- Gray Box Testing
+- Black Box Testing
+- Project Management
+- Atlassian
+- Assembla
+- YouTrack
+- Trello
+- Testing Techniques
+- Load Testing
+- Performance Testing
+- Stress Testing
+- Security Testing
+- Accessibility Testing
+- Non-Functional Testing
+- Functional Testing
+- UAT
+- Exploratory Testing
+- Sanity Testing
+- Regression Testing
+- Smoke Testing
+- Unit Testing
+- Integration Testing
+- SDLC Delivery Model
+- V Model
+- Waterfall
+- Agile Model
+- Kanban
+- Scrum
+- XP
+- SAFe
+- Manual Testing
+- TDD
+- Test Planning
+- Test Cases and Scenarios
+- Compatibility
+- Verification and Validation
+- HTML, CSS, JavaScript
+- Browser / Dev Tools
+- Ajax
+- Caching
+- SWAs, PWAs, JAMStack
+- CSR vs SSR
+- Responsive vs Adaptive
+- Selenium IDE
+- Ghost Inspector
+- Bug Magnet
+- Webdriver.io
+- Playwright
+- QA Wolf
+- Cypress
+- Jasmine
+- Nightwatch
+- Robot
+- Selenium
+- Jest
+- Puppeteer
+- Automated Testing
+- Frontend Automation
+- Basic Introduction
+- Browser Addons
+- Automation Frameworks
+- Backend Automation
+- Soap UI
+- Karateframework
+- Postman / Newman
+- REST Assured
+- Mobile Automation
+- Espresso
+- Detox
+- Appium
+- XCUITest
+- Accessibility Tests
+- Wave
+- AXE
+- Chrome DevTools
+- Load & Performance Testing
+- Lighthouse
+- Webpage Test
+- Gatling
+- K6
+- Artillery
+- Vegeta
+- JMeter
+- Locust
+- Authentication / Authorization
+- Vulnerability Scanning
+- Secrets Management
+- OWASP 10
+- Attack Vectors
+- Email Testing
+- Mailinator
+- Gmail Tester
+- Reporting
+- Allure
+- jUnit
+- Monitoring & Logs
+- Grafana
+- New Relic
+- RunScope
+- Sentry
+- Kibana
+- Datadog
+- Pager Duty
+- Version Control System
+- Git
+- Repo Hosting Services
+- GitHub
+- Bitbucket
+- GitLab
+- CI / CD
+- Circle CI
+- Drone
+- Jenkins
+- Travis CI
+- GitLab CI
+- Bamboo
+- TeamCity
+- Azure DevOps Services
+- Headless Testing
+- Zombie.js
+- Headless Chrome
+- Headless Fox
+- HTML Unit
+- Visit the following relevant roadmaps
+- Backend
+- Full-stack
+- Find the detailed version of this roadmap along with other similar roadmaps
+- roadmap.sh
